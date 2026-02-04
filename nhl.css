@@ -28,3 +28,8 @@ h1 {
   body{
     background-color: black;
   }
+
+  button{
+    background-color: silver;
+    color: black;
+  }
