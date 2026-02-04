@@ -21,14 +21,29 @@
   3.) Press <b>ENTER</b> to display the information</p>
   <h3>RULES: Have fun and GO JETS GO!</h3>
   <h3>Select a category:</h3>
-  <select>
+  <select id = "modes">
       <option value="default">Categories</option>
       <option value="Numbers">Numbers</option>
       <option value="Last Names">Last Names</option>
       <option value="Nicknames">Nicknames</option>
     </select>
+    <br><br>
 
-    <button>Search</button>
+    <!-- Number dropdown (hidden by default) -->
+<select id="numberSelect" style="display:none;">
+    <option value="default">Choose a #</option>
+  </select>
+  
+  <!-- Last name input (hidden by default) -->
+  <input type="text" id="lastNameInput" placeholder="Enter last name" style="display:none;">
+  
+  <!-- Nickname input (hidden by default) -->
+  <input type="text" id="nicknameInput" placeholder="Enter nickname" style="display:none;">
+   <br>
+  
+  <button id="Search" style="display:none;">Search</button>
+
+  <script src="jets.js"></script> 
 </body>
 
 <footer>
