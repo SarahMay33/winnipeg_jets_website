@@ -19,7 +19,7 @@
   <p>1.) Pick a Team you want to search through<br></p>
   <h3>RULES: Have fun</h3>
   <h3>Select A Team:</h3>
-  <select>
+  <select id = "teamSelect">
       <option value="default">Teams</option>
       <option value="Ducks">Anaheim Ducks </option>
       <option value="Bruins">Boston Bruins</option>
@@ -44,15 +44,15 @@
       <option value="Flyers">Philadelphia Flyers</option>
       <option value="Penguins">Pittsburgh Penguins</option>
       <option value="Sharks">San Jose Sharks</option>
-      <option value="Karken">Seattle Karken</option>
+      <option value="Kraken">Seattle Kraken</option>
       <option value="Blues">St Louis Blues</option>
       <option value="Lightning">Tampa Bay Lightning</option>
       <option value="Leafs">Toronto Maple Leafs</option>
-      <option value="Mamoth">Utah Mamoth</option>
+      <option value="Mamoth">Utah Mammoth</option>
       <option value="Canucks">Vancouver Canucks</option>
       <option value="Knights">Vegas Golden Knights</option>
       <option value="Capitals">Washington Capitals</option>
-      <option value="Jets">Winnipeg Jets (2.0)</option>
+      <option value="jets">Winnipeg Jets (2.0)</option>
 
 
       <option value="Coyotes">Arizona Coyotes</option>
@@ -73,7 +73,8 @@
       <option value="Americans1">New York Americans</option>
     </select>
 
-    <button>Search</button>
+    <button id ="search">Search</button>
+    <script src="nhl.js"></script>
 </body>
 
 <footer>
