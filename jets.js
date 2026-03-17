@@ -5,7 +5,7 @@ const nicknameInput = document.getElementById("nicknameInput");
 const searchBtn = document.getElementById("Search");
 
 // Populate numbers 1–98
-for (let i = 1; i <= 98; i++) {
+for (let i = 1; i <= 99; i++) {
     const option = document.createElement("option");
     option.value = i;
     option.textContent = i;
@@ -83,5 +83,3 @@ function displayResult(player) {
         <p>Nickname: ${player.nickname}</p>
     `;
 }
-
-
