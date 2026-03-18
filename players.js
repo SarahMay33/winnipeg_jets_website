@@ -26,6 +26,20 @@ const players = [
         number: 5,
         nickname: "Dilly"
     },
+
+    {
+        firstName: "Vladislav",
+        lastName: "Namestnikov",
+        number: 7,
+        nickname: "Vladi"
+    },
+
+    {
+        firstName: "Andrew",
+        lastName: "Copp",
+        number: 9,
+        nickname: "Copper"
+    },
     
     {
         firstName: "Gabriel",
