@@ -78,8 +78,17 @@ function displayResult(player) {
     }
 
     resultDiv.innerHTML = `
-        <h3>${player.firstName} ${player.lastName}</h3>
-        <p>Number: ${player.number}</p>
-        <p>Nickname: ${player.nickname}</p>
+        <div class="player-card">
+            <h3>${player.firstName} ${player.lastName}</h3>
+
+            <p>Number: ${player.number}</p>
+            <p>Nickname: ${player.nickname}</p>
+
+            <p>
+                <a href="${player.nhlProfile}" target="_blank" rel="noopener noreferrer">
+                    View NHL Stats
+                </a>
+            </p>
+        </div>
     `;
 }

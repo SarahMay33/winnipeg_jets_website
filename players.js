@@ -3,7 +3,7 @@ const players = [
         firstName: "Eric",
         lastName: "Comrie",
         number: 1,
-        nickname: "Coms"
+        nickname: "Coms",
     },
 
     {
@@ -119,13 +119,6 @@ const players = [
     },
 
     {
-        firstName: "Connor",
-        lastName: "Hellebuyck",
-        number: 37,
-        nickname: "MVP"
-    },
-
-    {
         firstName: "Mark",
         lastName: "Scheifele",
         number: 55,
@@ -150,7 +143,8 @@ const players = [
         firstName: "Kyle",
         lastName: "Connor",
         number: 81,
-        nickname: "KFC"
+        nickname: "KFC",
+        nhlProfile: "https://www.nhl.com/jets/player/kyle-connor-8478398/stats"
     },
 
     {
