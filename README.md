@@ -1,79 +1,117 @@
-winnipeg_jets_website
+# ✈️ Winnipeg Jets Player Search
 
-Winnipeg Jets Player Search
+A fan-made Winnipeg Jets player search website that allows users to look up players using their jersey number, last name, or nickname.
 
-A fan-made Winnipeg Jets player search website that allows users to look up players based on their jersey number, last name, or nickname.
+> **Disclaimer:** This is an independent, fan-made project. It is not affiliated with, sponsored by, or endorsed by the Winnipeg Jets or True North Sports & Entertainment.
 
-Disclaimer: This is a completely fan-made project and is not affiliated with, sponsored by, or endorsed by the Winnipeg Jets or True North Sports & Entertainment. This project is a work in progress, it is not complete so not everything works 100% perfectly.
-Features
+**Status:** 🚧 Work in Progress
 
-Search for Winnipeg Jets players by:
+---
 
-Jersey number
-Last name
-Nickname
-Displays player information including:
+## 🏒 Features
 
-First and last name
-Jersey number
-Nickname
-Years played for the jets
-Interactive search interface
+### Player Search
 
-Winnipeg Jets themed design
+Search for Winnipeg Jets players using three different categories:
 
-Technologies Used
+- **Jersey Number** – Find players by their jersey number.
+- **Last Name** – Search using a player's last name.
+- **Nickname** – Look up players using their nicknames.
 
-Current
+### Player Information
 
-HTML — Website structure
-CSS — Styling and page layout
-JavaScript — Search functionality and interactive features
-Planned
+Search results display:
 
-Java — Backend development using IntelliJ IDEA
-MySQL — Database for storing player information
-The long-term goal of this project is to turn it into a full-stack web application, with HTML/CSS/JavaScript handling the front end and Java/MySQL handling the back end and player database.
+- First and last name
+- Jersey number
+- Nickname
+- **Learn More** link to the player's NHL profile
 
-How It Works
+### Website Design
 
-Select a search category:
+- Interactive search interface
+- Winnipeg Jets-inspired colour scheme
+- Simple and easy-to-use layout
 
-Numbers
-Last Names
-Nicknames
-Enter or select the information you want to search for.
+---
 
-Press the Search button.
+## 💻 Technologies Used
 
-The website searches the player data and displays the matching player's information.
+### Currently Implemented
 
-Project Structure
+| Technology | Purpose |
+|---|---|
+| HTML | Website structure |
+| CSS | Styling and page layout |
+| JavaScript | Search functionality and interactive features |
 
+### Planned Technologies
+
+| Technology | Purpose |
+|---|---|
+| Java | Backend development |
+| MySQL | Database and player information management |
+
+---
+
+## 📂 Project Structure
+
+```text
 Winnipeg-Jets-Player-Search/
 │
-├── jets.html        # Main webpage
-├── jets.css         # Website styling
-├── jets.js          # Search functionality
-└── players.js       # Player information and data
-Future Plans
+├── jets.html       # Main webpage
+├── jets.css        # Website styling
+├── jets.js         # Search functionality
+└── players.js      # Player information and data
+```
 
-The project is currently being developed and I plan to expand it into a full-stack application.
+---
 
-Future additions include:
+## ⚙️ How It Works
 
-Connecting the website to a MySQL database
-Creating a Java backend using IntelliJ IDEA
-Connecting the Java backend to the website
-Moving player information from the JavaScript file into the MySQL database
-Player photos
-Link the NHL.com player page to show up when a player is seached as a "learn more" link option
-Expanding the database to include additional Winnipeg Jets players and historical information
-Expanding the website so other NHL teams can be included
-Purpose
+1. Open the website.
+2. Select a search category:
+   - Numbers
+   - Last Names
+   - Nicknames
+3. Enter or select the information you want to search for.
+4. Click the **Search** button.
+5. View the matching player's information.
+6. Select **Learn More** to visit their NHL player profile.
 
-This project was created as a personal programming project to practice and showcase HTML, CSS, and JavaScript, while combining those skills with my interest in the Winnipeg Jets and hockey.
+---
 
-As development continues, the project will also allow me to practice Java, MySQL, databases, backend development, and full-stack web development.
+## 🚀 Future Development
 
-GO JETS GO! ✈️
+The long-term goal is to expand this project into a full-stack web application.
+
+Planned additions and improvements include:
+
+- [ ] Develop a Java backend using IntelliJ IDEA.
+- [ ] Create a MySQL database to store player information.
+- [ ] Connect the Java backend to the website.
+- [ ] Move player information from JavaScript into MySQL.
+- [ ] Add player photos and headshots.
+- [ ] Expand the database to include additional current and historical Winnipeg Jets players.
+- [ ] Expand the website to support other NHL teams.
+
+---
+
+## 🎯 Project Purpose
+
+This project was created as a personal programming project to combine my interest in hockey and the Winnipeg Jets with my interest in computer science.
+
+It provides an opportunity to develop and practice skills in:
+
+- Frontend web development
+- HTML, CSS, and JavaScript
+- Java programming
+- MySQL and database management
+- Backend development
+- Full-stack application development
+
+As development continues, the project will grow into a more complete application while allowing me to explore new programming languages, technologies, and development concepts.
+
+---
+
+**GO JETS GO! ✈️🏒**
