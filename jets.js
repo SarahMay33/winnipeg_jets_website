@@ -71,6 +71,8 @@ function searchPlayer() {
     displayResult(foundPlayer);
 }
 
+
+
 function displayResult(player) {
     if (!player) {
         resultDiv.innerHTML = "<p>No player found.</p>";
@@ -79,16 +81,27 @@ function displayResult(player) {
 
     resultDiv.innerHTML = `
         <div class="player-card">
-            <h3>${player.firstName} ${player.lastName}</h3>
 
-            <p>Number: ${player.number}</p>
-            <p>Nickname: ${player.nickname}</p>
+            ${player.image ? `
+                <img src="${player.image}"
+                     alt="${player.firstName} ${player.lastName}">
+            ` : ""}
 
-            <p>
-                <a href="${player.nhlProfile}" target="_blank" rel="noopener noreferrer">
-                    View NHL Stats
-                </a>
-            </p>
+            <div class="player-info">
+                <h3>${player.firstName} ${player.lastName}</h3>
+
+                <p>Number: ${player.number}</p>
+                <p>Nickname: ${player.nickname}</p>
+
+                <p>
+                    <a href="${player.nhlProfile}"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Learn More
+                    </a>
+                </p>
+            </div>
+
         </div>
     `;
 }

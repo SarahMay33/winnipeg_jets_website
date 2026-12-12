@@ -4,7 +4,8 @@ const players = [
         lastName: "Comrie",
         number: 1,
         nickname: "Coms",
-        nhlProfile: "https://www.nhl.com/sharks/player/eric-comrie-8477480/stats"
+        nhlProfile: "https://www.nhl.com/sharks/player/eric-comrie-8477480/stats",
+        image: "https://assets.nhle.com/mugs/nhl/20262027/SJS/8477480.png"
     },
 
     {
@@ -12,7 +13,8 @@ const players = [
         lastName: "Demelo",
         number: 2,
         nickname: "Smoke",
-        nhlProfile: "https://www.nhl.com/jets/player/dylan-demelo-8476331/stats"
+        nhlProfile: "https://www.nhl.com/jets/player/dylan-demelo-8476331/stats",
+        image: "https://assets.nhle.com/mugs/nhl/20262027/WPG/8476331.png"
     },
 
     {
@@ -20,7 +22,8 @@ const players = [
         lastName: "Pionk",
         number: 4,
         nickname: "Peeler",
-        nhlProfile: "https://www.nhl.com/jets/player/neal-pionk-8480145/stats"
+        nhlProfile: "https://www.nhl.com/jets/player/neal-pionk-8480145/stats",
+        image: "https://assets.nhle.com/mugs/nhl/20262027/WPG/8480145.png"
     },
 
     {
@@ -28,7 +31,8 @@ const players = [
         lastName: "Dillon",
         number: 5,
         nickname: "Dilly",
-        nhlProfile: "https://www.nhl.com/devils/player/brenden-dillon-8475455/stats"
+        nhlProfile: "https://www.nhl.com/devils/player/brenden-dillon-8475455/stats",
+        image:"https://www.hockeydb.com/ihdb/photos/brenden-dillon-2023-6378.jpg"
     },
 
     {
@@ -36,7 +40,8 @@ const players = [
         lastName: "Namestnikov",
         number: 7,
         nickname: "Vladi",
-        nhlProfile: "https://www.nhl.com/jets/player/vladislav-namestnikov-8476480/stats"
+        nhlProfile: "https://www.nhl.com/jets/player/vladislav-namestnikov-8476480/stats",
+        image: "https://a.espncdn.com/combiner/i?img=/i/headshots/nhl/players/full/2562622.png"
     },
 
     {
@@ -44,7 +49,8 @@ const players = [
         lastName: "Copp",
         number: 9,
         nickname: "Copper",
-        nhlProfile: "https://www.nhl.com/redwings/player/andrew-copp-8477429/stats"
+        nhlProfile: "https://www.nhl.com/redwings/player/andrew-copp-8477429/stats",
+        image: "https://www.hockeydb.com/ihdb/photos/andrew-copp-2019-6378.jpg"
     },
     
     {
@@ -52,7 +58,8 @@ const players = [
         lastName: "Vilardi",
         number: 13,
         nickname: "Gabe",
-        nhlProfile: "https://www.nhl.com/jets/player/gabriel-vilardi-8480014/stats"
+        nhlProfile: "https://www.nhl.com/jets/player/gabriel-vilardi-8480014/stats",
+        image: "https://a.espncdn.com/combiner/i?img=/i/headshots/nhl/players/full/4233583.png&w=350&h=254"
     },
 
     {
@@ -60,7 +67,8 @@ const players = [
         lastName: "Lowry",
         number: 17,
         nickname: "Lows",
-        nhlProfile: "https://www.nhl.com/jets/player/adam-lowry-8476392/stats"
+        nhlProfile: "https://www.nhl.com/jets/player/adam-lowry-8476392/stats",
+        image: "https://images.sportsnet.ca/player_headshots/NHL/600/f2d03d98-f350-42c3-bbd3-cd6d704a0401.png"
     },
 
     {
@@ -68,7 +76,8 @@ const players = [
         lastName: "Little",
         number: 18,
         nickname: "Litts",
-        nhlProfile: "https://www.nhl.com/player/bryan-little-8473412/stats"
+        nhlProfile: "https://www.nhl.com/player/bryan-little-8473412/stats",
+        image: "https://a.espncdn.com/combiner/i?img=/i/headshots/nhl/players/full/3508.png"
     },
 
     {
@@ -76,7 +85,8 @@ const players = [
         lastName: "Toews",
         number: 19,
         nickname: "Tazer",
-        nhlProfile: "https://www.nhl.com/player/jonathan-toews-8473604/stats"
+        nhlProfile: "https://www.nhl.com/player/jonathan-toews-8473604/stats",
+        image: "https://assets.nhle.com/mugs/nhl/latest/8473604.png"
     },
 
     {
@@ -84,7 +94,8 @@ const players = [
         lastName: "Appleton",
         number: 22,
         nickname: "Apple",
-        nhlProfile: "https://www.nhl.com/redwings/player/mason-appleton-8478891/stats"
+        nhlProfile: "https://www.nhl.com/redwings/player/mason-appleton-8478891/stats",
+        image: "https://www.hockeydb.com/ihdb/photos/mason-appleton-2025-6378.jpg"
     },
 
     {
@@ -92,7 +103,8 @@ const players = [
         lastName: "Wheeler",
         number: 26,
         nickname: "Wheels",
-        nhlProfile: "https://www.nhl.com/player/blake-wheeler-8471218/stats"
+        nhlProfile: "https://www.nhl.com/player/blake-wheeler-8471218/stats",
+        image:"https://assets.nhle.com/mugs/nhl/latest/8471218.png"
     },
 
     {
@@ -100,7 +112,8 @@ const players = [
         lastName: "Ehlers",
         number: 27,
         nickname: "Fly",
-        nhlProfile: "https://www.nhl.com/hurricanes/player/nikolaj-ehlers-8477940/stats"
+        nhlProfile: "https://www.nhl.com/hurricanes/player/nikolaj-ehlers-8477940/stats",
+        image: "https://athletespeakers-assets.s3.us-west-2.amazonaws.com/speakers/1532534474_nikolaj-ehlers.png"
     },
 
     {
@@ -108,7 +121,8 @@ const players = [
         lastName: "Liane",
         number: 29,
         nickname: "Hatrick",
-        nhlProfile: "https://www.nhl.com/player/patrik-laine-8479339/stats"
+        nhlProfile: "https://www.nhl.com/player/patrik-laine-8479339/stats",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgBQbNfFKrEhV1CysszJ09OtFc5ty4rozuc1XAbrAVaQ&s=10"
     },
 
     {
@@ -116,7 +130,8 @@ const players = [
         lastName: "Pavelec",
         number: 31,
         nickname: "Pavey",
-        nhlProfile: "https://www.nhl.com/player/ondrej-pavelec-8471715/stats"
+        nhlProfile: "https://www.nhl.com/player/ondrej-pavelec-8471715/stats",
+        image: "https://www.hockeydb.com/ihdb/photos/ondrej-pavelec-2016-6378.jpg"
     },
 
     {
@@ -124,7 +139,8 @@ const players = [
         lastName: "Byfuglien",
         number: 33,
         nickname: "Big Buff",
-        nhlProfile: "https://www.nhl.com/player/dustin-byfuglien-8470834/stats"
+        nhlProfile: "https://www.nhl.com/player/dustin-byfuglien-8470834/stats",
+        image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBAOY6b5SzMJMBUjG7de5nUmXwl6sWGppTtKpmnPh1KWlcJui67SEP5CC1&s=10"
     },
 
     {
@@ -132,7 +148,8 @@ const players = [
         lastName: "Hellebuyck",
         number: 37,
         nickname: "Helle",
-        nhlProfile: "https://www.nhl.com/devils/player/connor-hellebuyck-8476945/stats"
+        nhlProfile: "https://www.nhl.com/devils/player/connor-hellebuyck-8476945/stats",
+        image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPAg-COVA6od2pZxrAU6PPGjdWNVipMeM-DcwqJdcNuw&s=10"
     },
 
     {
@@ -140,7 +157,8 @@ const players = [
         lastName: "Scheifele",
         number: 55,
         nickname: "Scheif",
-        nhlProfile: "https://www.nhl.com/jets/player/mark-scheifele-8476460/stats"
+        nhlProfile: "https://www.nhl.com/jets/player/mark-scheifele-8476460/stats",
+        image:"https://a.espncdn.com/i/headshots/nhl/players/full/2562632.png"
     },
 
     {
@@ -148,7 +166,8 @@ const players = [
         lastName: "Myers",
         number: 57,
         nickname: "Mysie",
-        nhlProfile: "https://www.nhl.com/stars/player/tyler-myers-8474574/stats"
+        nhlProfile: "https://www.nhl.com/stars/player/tyler-myers-8474574/stats",
+        image:"https://www.hockeydb.com/ihdb/photos/tyler-myers-2015-6378.jpg"
     },
 
     {
@@ -156,7 +175,8 @@ const players = [
         lastName: "Stanley",
         number: 64,
         nickname: "Stanimal",
-        nhlProfile: "https://www.nhl.com/islanders/player/logan-stanley-8479378/stats"
+        nhlProfile: "https://www.nhl.com/islanders/player/logan-stanley-8479378/stats",
+        image:"https://www.officepools.com/media/1756910262/photos/7126.png"
     },
 
     {
@@ -164,7 +184,8 @@ const players = [
         lastName: "Connor",
         number: 81,
         nickname: "KFC",
-        nhlProfile: "https://www.nhl.com/jets/player/kyle-connor-8478398/stats"
+        nhlProfile: "https://www.nhl.com/jets/player/kyle-connor-8478398/stats",
+        image: "https://b.fssta.com/uploads/application/nhl/headshots/5074.png"
     },
 
     {
@@ -172,7 +193,8 @@ const players = [
         lastName: "Perreault",
         number: 85,
         nickname: "Frenchy",
-        nhlProfile: "https://www.nhl.com/player/mathieu-perreault-8473618/stats"
+        nhlProfile: "https://www.nhl.com/player/mathieu-perreault-8473618/stats",
+        image:"https://assets.nhle.com/mugs/nhl/20092010/WSH/8473618.png"
     },
 
     {
@@ -180,7 +202,8 @@ const players = [
         lastName: "Schmidt",
         number: 88,
         nickname: "Schmitty",
-        nhlProfile: "https://www.nhl.com/utah/player/nate-schmidt-8477220/stats"
+        nhlProfile: "https://www.nhl.com/utah/player/nate-schmidt-8477220/stats",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRR-jdFWY4QQ5f2Sb579EqLalJEcsCPKTS99zHUA3ef3ae2cdRSHwWbkpm&s=10"
     },
 
     {
@@ -188,6 +211,7 @@ const players = [
         lastName: "Perfetti",
         number: 91,
         nickname: "Fetts",
-        nhlProfile: "https://www.nhl.com/jets/player/cole-perfetti-8482149/stats"
+        nhlProfile: "https://www.nhl.com/jets/player/cole-perfetti-8482149/stats",
+        image: "https://b.fssta.com/uploads/application/nhl/headshots/6372.vresize.350.350.medium.2.png"
     },
 ];
