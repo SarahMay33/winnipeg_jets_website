@@ -25,9 +25,20 @@ h1 {
     
   }
 
-  body{
+  body {
+    background-image:
+        linear-gradient(
+            rgba(4, 30, 66, 0.75),
+            rgba(4, 30, 66, 0.85)
+        ),
+        url("https://www.sgclark.com/blog/wp-content/uploads/nhl_winnipeg_jets_oldschool_90s_blue.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
     background-color: #041E42;
-  }
+}
 
   button{
     background-color: #A6192E;
