@@ -23,7 +23,7 @@
   <h2><b>How it works:</b></h2>
   <p>1.) Pick if you want to search based on nicknames, player numbers, or last names<br>
   2.) Enter info based on what you option you chose previously<br>
-  3.) Press <b>ENTER</b> to display the information</p>
+  3.) Press <b>SEARCH</b> to display the information</p>
   <h3>RULES: Have fun and GO JETS GO!</h3>
   <h3>Select a category:</h3>
   <select id = "modes">
@@ -31,6 +31,7 @@
       <option value="Numbers">Numbers</option>
       <option value="Last Names">Last Names</option>
       <option value="Nicknames">Nicknames</option>
+      <option value="Positions">Positions</option>
     </select>
     <br><br>
 
@@ -45,11 +46,20 @@
   <!-- Nickname input (hidden by default) -->
   <input type="text" id="nicknameInput" placeholder="Enter nickname" style="display:none;">
    <br>
+
+     <!-- Position dropdown (hidden by default) -->
+<select id="positionSelect" style="display:none;">
+  <option value="default">Pick one</option>
+  <option value="C">Centre</option>
+  <option value="LW">Left Wing</option>
+  <option value="RW">Right Wing</option>
+  <option value="D">Defence</option>
+  <option value="G">Goalie</option>
+</select>
   
   <button id="Search" style="display:none;">Search</button>
 
   <div id="result"></div> <!--might not need this!-->
-
 
   <!--connecting other files together-->
   <script src="players.js"></script>
