@@ -25,9 +25,13 @@ h1 {
     
   }
 
-  body{
-    background-color: black;
-  }
+  body {
+    background-image: url("https://s3-alpha.figma.com/hub/file/2268168230945710113/7f551819-eb68-465b-a682-5fc9db96797b-cover.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
 
   button{
     background-color: silver;
