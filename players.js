@@ -171,12 +171,30 @@ const players = [
     },
 
     {
+        firstName: "Viggo",
+        lastName: "Bjorck",
+        number: 61,
+        nickname: "None Found",
+        nhlProfile: "https://www.nhl.com/jets/player/viggo-björck-8486025/stats",
+        image:"https://assets.nhle.com/mugs/nhl/20262027/WPG/8486025.png"
+    },
+
+    {
         firstName: "Logan",
         lastName: "Stanley",
         number: 64,
         nickname: "Stanimal",
         nhlProfile: "https://www.nhl.com/islanders/player/logan-stanley-8479378/stats",
         image:"https://www.officepools.com/media/1756910262/photos/7126.png"
+    },
+
+    {
+        firstName: "Stuart",
+        lastName: "Skinner",
+        number: 74,
+        nickname: "Stu",
+        nhlProfile: "https://www.nhl.com/jets/player/stuart-skinner-8479973/stats",
+        image: "https://a.espncdn.com/combiner/i?img=/i/headshots/nhl/players/full/4268767.png"
     },
 
     {
