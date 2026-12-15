@@ -60,16 +60,13 @@ function searchPlayer() {
     const mode = modeSelect.value;
     let foundPlayers = [];
 
+    //handles if there is more than one player under the same number 
     if (mode === "Numbers") {
         const selectedNumber = parseInt(numberSelect.value);
-
-        const player = players.find(
+    
+        foundPlayers = players.filter(
             p => p.number === selectedNumber
         );
-
-        if (player) {
-            foundPlayers.push(player);
-        }
     }
     else if (mode === "Last Names") {
         const lastName = lastNameInput.value.trim().toLowerCase();
