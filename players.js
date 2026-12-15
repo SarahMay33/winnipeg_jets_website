@@ -50,6 +50,16 @@ const players = [
     },
 
     {
+        firstName: "Jacob",
+        lastName: "Trouba",
+        number: 8,
+        nickname: "None Found",
+        position: "D",
+        nhlProfile: "https://www.nhl.com/sharks/player/jacob-trouba-8476885/stats",
+        image: "https://assets.nhle.com/mugs/nhl/20262027/SJS/8476885.png"
+    },
+
+    {
         firstName: "Andrew",
         lastName: "Copp",
         number: 9,
@@ -57,6 +67,16 @@ const players = [
         position: "C",
         nhlProfile: "https://www.nhl.com/redwings/player/andrew-copp-8477429/stats",
         image: "https://www.hockeydb.com/ihdb/photos/andrew-copp-2019-6378.jpg"
+    },
+
+    {
+        firstName: "Evander",
+        lastName: "Kane",
+        number: 9,
+        nickname: "Kane Train",
+        position: "LW",
+        nhlProfile: "https://www.nhl.com/player/evander-kane-8475169/stats",
+        image: "https://images.sportsnet.ca/player_headshots/NHL/600/4354082b-0f24-11e2-8525-18a905767e44.png"
     },
     
     {
@@ -67,6 +87,16 @@ const players = [
         position: "C",
         nhlProfile: "https://www.nhl.com/jets/player/gabriel-vilardi-8480014/stats",
         image: "https://a.espncdn.com/combiner/i?img=/i/headshots/nhl/players/full/4233583.png&w=350&h=254"
+    },
+
+    {
+        firstName: "Andrew",
+        lastName: "Ladd",
+        number: 16,
+        nickname: "Gary",
+        position: "LW",
+        nhlProfile: "https://www.nhl.com/player/andrew-ladd-8471217/stats",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzXHS5kjVuE_DInSDTGhAl9cAH2DcpQu9YtiFL4SBC-Q&s=10"
     },
 
     {
@@ -170,6 +200,16 @@ const players = [
     },
 
     {
+        firstName: "Tobias",
+        lastName: "Enstrom",
+        number: 39,
+        nickname: "Mighty Moose",
+        position: "D",
+        nhlProfile: "https://www.nhl.com/player/toby-enstrom-8470828/stats",
+        image:"https://assets.nhle.com/mugs/nhl/latest/8470828.png"
+    },
+
+    {
         firstName: "Mark",
         lastName: "Scheifele",
         number: 55,
@@ -207,6 +247,16 @@ const players = [
         position: "D",
         nhlProfile: "https://www.nhl.com/islanders/player/logan-stanley-8479378/stats",
         image:"https://www.officepools.com/media/1756910262/photos/7126.png"
+    },
+
+    {
+        firstName: "Micheal",
+        lastName: "Frolik",
+        number: 67,
+        nickname: "Baby Jagr",
+        position: "RW",
+        nhlProfile: "https://www.nhl.com/player/michael-frolik-8473564/stats",
+        image:"https://assets.nhle.com/mugs/nhl/latest/8473564.png"
     },
 
     {
