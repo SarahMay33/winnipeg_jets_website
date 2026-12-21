@@ -9,4 +9,3 @@ document.getElementById("search").addEventListener("click", function () {
     // Redirect to the matching HTML file
     window.location.href = team + ".html";
 });
-
