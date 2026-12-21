@@ -1,5 +1,5 @@
 h1 {
-    color: #A6192E;
+    color: #3C67A1;
     text-align: center;
   }
   
@@ -17,7 +17,7 @@ h1 {
   }
   
   select{
-    background-color: #A6192E;
+    background-color: #3C67A1;
     color: white;
     width: 130px;
     height: 30px;
@@ -27,11 +27,7 @@ h1 {
 
   body {
     background-image:
-        linear-gradient(
-            rgba(4, 30, 66, 0.75),
-            rgba(4, 30, 66, 0.85)
-        ),
-        url("https://www.sgclark.com/blog/wp-content/uploads/nhl_winnipeg_jets_oldschool_90s_blue.png");
+        url("https://www.sgclark.com/blog/wp-content/uploads/nhl_winnipeg_jets_home.png");
 
     background-size: cover;
     background-position: center;
