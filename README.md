@@ -14,6 +14,8 @@ The long-term goal is to develop this project into a full-stack web application 
 
 ### Player Search
 
+The website currently offers two teams to search through: Jets 1.0 and Jets 2.0.
+
 Search for Winnipeg Jets players using four different categories:
 
 - **Jersey Number** – Find players by their jersey number. Supports multiple players sharing the same number.
@@ -37,7 +39,6 @@ Search results display player information in custom player cards, including:
 - JavaScript-based player database.
 - Includes current and former Winnipeg Jets players.
 - Stores individual player information, including names, numbers, positions, nicknames, and headshot links.
-- Designed to support historical roster expansion.
 - Supports players who have shared jersey numbers.
 
 ### Website Design & Navigation
@@ -50,6 +51,7 @@ Search results display player information in custom player cards, including:
 - NHL logo navigation button that returns users to the NHL team selection page.
 - Hover effects and visual styling.
 - Simple and easy-to-use layout.
+- Jets 1.0 includes a light and dark mode toggle.
 
 ---
 
@@ -77,40 +79,33 @@ Search results display player information in custom player cards, including:
 
 ## 📂 Project Structure
 
-```text
-Winnipeg-Jets-Player-Search/
-│
-├── jets.html       # Winnipeg Jets player search webpage
-├── jets.css        # Jets website styling and responsive layouts
-├── jets.js         # Search functionality and dynamic player cards
-├── players.js      # Player information and headshot data
-│
-├── nhl.html        # NHL team selection webpage
-├── nhl.css         # NHL homepage styling
-├── nhl.js          # NHL team selection functionality
-│
-├── WJwebsite.sql   # Initial SQL database development
-│
-└── README.md       # Project documentation
-```
+The project contains separate files for the NHL homepage, Jets 1.0, Jets 2.0, styling, and player information.
+
+- **NHL Homepage:** Team selection webpage.
+- **Jets 1.0:** First Winnipeg Jets player search website.
+- **Jets 2.0:** Second Winnipeg Jets player search website.
+- **Player Database:** JavaScript player information and headshot data.
+- **CSS Files:** Website styling and theme-specific stylesheets.
+- **SQL File:** Initial SQL database development.
+- **README.md:** Project documentation.
 
 ---
 
 ## ⚙️ How It Works
 
 1. Open the NHL team selection webpage.
-2. Select the Winnipeg Jets.
-3. Navigate to the Jets player search page.
-4. Select a search category:
-   - Numbers
+2. Choose Jets 1.0 or Jets 2.0.
+3. Select a search category:
+   - Jersey Numbers
    - Last Names
    - Nicknames
    - Positions
-5. Enter or select the information you want to search for.
-6. Click the **Search** button.
-7. View matching players displayed in individual player cards.
-8. Select **Learn More** to visit a player's NHL profile.
-9. Click the NHL logo to return to the NHL team selection page.
+4. Enter or select the information you want to search for.
+5. Click the **Search** button.
+6. View matching players displayed in individual player cards.
+7. Select **Learn More** to visit a player's NHL profile.
+8. Click the NHL logo to return to the NHL team selection page.
+9. In Jets 1.0, use the theme toggle to switch between light and dark mode.
 
 ---
 
@@ -118,11 +113,13 @@ Winnipeg-Jets-Player-Search/
 
 The long-term goal is to expand this project into a full-stack web application.
 
-### Player Database & Web Development
+### Player Database & Frontend
 
-- [ ] Expand the database to include additional current and historical Winnipeg Jets players from 2011 onward.
-- [ ] Add season-based filtering and additional player information.
-- [ ] Continue improving the website's visual design and user experience.
+- [ ] Add years played for each player.
+- [ ] Implement season-based filtering.
+- [ ] Continue improving the player database.
+- [ ] Continue improving the website's frontend and user experience.
+- [ ] Add saved theme preferences using Local Storage.
 
 ### Backend & Database Development
 
@@ -130,12 +127,6 @@ The long-term goal is to expand this project into a full-stack web application.
 - [ ] Continue developing the MySQL database.
 - [ ] Connect the Java backend to the website.
 - [ ] Move player information from JavaScript into MySQL.
-
-### Multi-Team Expansion
-
-- [ ] Expand the platform to support additional NHL teams.
-- [ ] Develop reusable team selection and player search functionality.
-- [ ] Introduce team-specific colours, logos, backgrounds, and player databases.
 
 ---
 
@@ -156,7 +147,7 @@ It provides an opportunity to develop and demonstrate skills in:
 - Version control using Git
 - Responsive web design
 
-As development continues, the project will evolve from a Winnipeg Jets player search website into a more complete application, with the potential to support multiple NHL teams.
+As development continues, the project will evolve from a Winnipeg Jets player search website into a more complete application.
 
 ---
 
