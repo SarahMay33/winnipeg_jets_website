@@ -78,6 +78,16 @@ const players = [
         nhlProfile: "https://www.nhl.com/player/evander-kane-8475169/stats",
         image: "https://images.sportsnet.ca/player_headshots/NHL/600/4354082b-0f24-11e2-8525-18a905767e44.png"
     },
+
+    {
+        firstName: "Alex",
+        lastName: "Iafalo",
+        number: 9,
+        nickname: "AI",
+        positiion: "LW",
+        nhlProfile: "https://www.nhl.com/jets/player/alex-iafallo-8480113/stats",
+        image: "https://a.espncdn.com/combiner/i?img=/i/headshots/nhl/players/full/3652598.png"
+    },
     
     {
         firstName: "Gabriel",
